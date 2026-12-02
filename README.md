@@ -2,7 +2,7 @@
 
 This draft contains 65 existing Sjónabók grids. The chart ledger contains 3 entries still marked `redo`.
 
-- [Browse and download TXT grids](https://sjonabok.github.io/sjonabok-data-arnold1825/)
+- [Browse and download TXT grids](https://sjonabok.github.io/data-arnold1825/)
 - [Source catalogue and rights](metadata/README.md)
 - [Source record](https://archive.org/details/MAB.31962000742456Images_201306)
 
