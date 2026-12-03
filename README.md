@@ -6,7 +6,7 @@ This draft contains 65 existing Sjónabók grids. The chart ledger contains 3 en
 - [Source catalogue and rights](metadata/README.md)
 - [Source record](https://archive.org/details/MAB.31962000742456Images_201306)
 
-The [source page ledger](books/images.csv) records how to find each scanned page. The [chart ledger](books/charts.csv) records the reader's region, dimensions and review result. Existing grids and reading records were copied from [Sjónabók b4368ee4e7b0](https://github.com/sjonabok/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720).
+The [source page ledger](books/images.csv) records how to find each scanned page. The [chart ledger](books/charts.csv) records the reader's region, dimensions and review result. Existing grids and reading records were copied from [Sjónabók b4368ee4e7b0](https://github.com/sjonabok/digitiser/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720).
 
 A weaver's book: handwritten German preface, threading notes (n9 to n62), then block-pattern drafts drawn as black dots on point paper ruled in orange-red (n64 to n193, n205). Read from colour scans with books/graph.py --red-is grid (RulingGrid), which finds every cell as a square between the red lines, so the grid follows the bent pages; n182 and n186 fell back to the grey reader.
 
